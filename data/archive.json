@@ -1267,7 +1267,9 @@
         }
       ],
       "overall_tone": "Mixed start to November. The Dow held up on value and cyclical strength while the Nasdaq and S&P 500 remained under pressure from lingering tech caution. The sharp drop in oil provided relief on the inflation front and supported broader market breadth, but AI and growth stocks continued to face scrutiny."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-10-30T20:00:00+00:00",
       "header": "Friday, October 30, 2026's Report",
@@ -1351,9 +1353,7 @@
         }
       ],
       "overall_tone": "Sharp tech-driven decline to close the week and the month. The Nasdaq’s steep drop highlighted renewed skepticism about AI-related valuations and capital intensity, while safer assets and energy provided relative resilience. Markets closed the month with the Nasdaq notably weaker and investors more cautious on mega-cap growth names."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-10-29T20:00:00+00:00",
       "header": "Thursday, October 29, 2026's Report",
