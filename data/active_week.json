@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-01T20:00:00+00:00",
+    "header": "Tuesday, December 1, 2026's Report",
+    "headline": "U.S. stocks rose on Tuesday, December 1, 2026, extending the recent recovery in technology and AI-related shares.",
+    "summary": "U.S. stocks rose on Tuesday, December 1, 2026, extending the recent recovery in technology and AI-related shares. The Nasdaq led the advance as the market began December on a positive note following a difficult November.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,935.33",
+          "change": "+111.60 points",
+          "pct": "+0.22%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,404.20",
+          "change": "+59.47 points",
+          "pct": "+0.81%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,800.05",
+          "change": "+320.84 points",
+          "pct": "+1.31%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,766.06",
+          "change": "+14.80 points",
+          "pct": "+0.54%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields rose, with the 10-year yield moving back above 5% amid stronger economic data.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices jumped sharply (around 5%) on geopolitical concerns. Gold declined modestly.",
+      "oil": "",
+      "gold": "Gold declined modestly."
+    },
+    "currencies": {
+      "summary": "The U.S. dollar strengthened. The VIX eased as equity volatility cooled."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "European equities finished higher. Asian markets were mixed."
+    },
+    "key_drivers": [
+      {
+        "title": "Continued AI/tech recovery",
+        "text": "Investors kept buying semiconductor, AI infrastructure, and related names after the November sell-off. Nvidia and other chipmakers provided leadership."
+      },
+      {
+        "title": "Economic data",
+        "text": "The ISM manufacturing index remained solidly in expansion territory, and job openings data came in stronger than expected, reinforcing resilience in the economy and supporting higher rate expectations."
+      },
+      {
+        "title": "Start of December",
+        "text": "The session marked a constructive beginning to the month after November’s losses for the major indexes. The S&P 500 notched its third consecutive daily gain."
+      },
+      {
+        "title": "Geopolitics and oil",
+        "text": "Reports related to potential Middle East developments helped drive the sharp rise in crude prices, lifting energy shares."
+      }
+    ],
+    "overall_tone": "Positive and tech-led. A solid start to December as the AI and semiconductor rebound continued, supported by resilient economic readings. Higher yields reflected stronger growth signals, while the broader market maintained a constructive bias heading into the final month of the year."
+  },
+  {
     "timestamp": "2026-11-30T20:00:00+00:00",
     "header": "Monday, November 30, 2026's Report",
     "headline": "U.S. stocks closed higher on Monday, November 30, 2026, the final trading day of the month, as technology and AI-related shares extended their recent rebound.",
