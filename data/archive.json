@@ -1,6 +1,40 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-11-26T20:00:00+00:00",
+      "header": "Thursday, November 26, 2026's Report",
+      "headline": "U.S. stock markets were closed on Thursday, November 26, 2026, in observance of Thanksgiving Day.",
+      "summary": "U.S. stock markets were closed on Thursday, November 26, 2026, in observance of Thanksgiving Day. There was no regular trading session on the New York Stock Exchange or Nasdaq, and therefore no official closing prices for the major equity indexes.",
+      "us_equities": {
+        "indices": [],
+        "volatility": "",
+        "breadth": "",
+        "sectors": "",
+        "notable_movers": [],
+        "other": ""
+      },
+      "bonds": {
+        "summary": "",
+        "yields": [],
+        "notes": ""
+      },
+      "commodities": {
+        "summary": "",
+        "oil": "",
+        "gold": ""
+      },
+      "currencies": {
+        "summary": ""
+      },
+      "global_markets": {
+        "asia": "",
+        "europe": "",
+        "summary": ""
+      },
+      "key_drivers": [],
+      "overall_tone": "Quiet holiday. No equity market activity occurred on November 26. Attention shifts to the abbreviated Black Friday session and the broader post-holiday trading environment."
+    },
+    {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
       "headline": "On Wednesday, November 25, 2026, U.S. stocks closed mixed after a volatile session.",
@@ -335,7 +369,9 @@
         }
       ],
       "overall_tone": "Deeply risk-off and negative. A broad and aggressive unwind of the AI trade drove major indexes into correction territory, erased most or all of the year’s gains for key benchmarks, and produced the worst weekly performance in more than a year. Volatility rose sharply as the multi-day sell-off intensified into the weekend."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -419,9 +455,7 @@
         }
       ],
       "overall_tone": "Broadly risk-off and negative. Despite a strong Anthropic IPO debut, selling intensified and spread across the market, extending multi-day declines and pushing major indexes to multi-month lows. Breadth was extremely poor, and volatility rose as investors continued to reassess the AI trade and broader growth outlook."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
@@ -1351,7 +1385,9 @@
         }
       ],
       "overall_tone": "Strong risk-on session. The combination of reduced political uncertainty and a sharp drop in oil prices fueled a broad equity rally, with the Dow leading the way. Energy was the main underperformer, while consumer and financial stocks benefited most from the shift in the policy and inflation outlook."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-03T20:00:00+00:00",
       "header": "Tuesday, November 3, 2026's Report",
@@ -1435,9 +1471,7 @@
         }
       ],
       "overall_tone": "Mixed but constructive for technology. A rebound in semiconductors and AI names helped the Nasdaq and S&P 500 recover some ground, while Apple and the Dow lagged. Stronger labor data lifted yields, and oil remained under pressure on diplomatic hopes. Markets closed cautiously as election results began to emerge."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-02T20:00:00+00:00",
       "header": "Monday, November 2, 2026's Report",
