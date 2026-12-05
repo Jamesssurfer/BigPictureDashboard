@@ -1297,7 +1297,9 @@
         }
       ],
       "overall_tone": "Stabilization and selective rebound after a volatile week. Tech led a modest recovery, but the broader market remained cautious following the midterm results, the AI sell-off, and resilient labor-market data."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-05T20:00:00+00:00",
       "header": "Thursday, November 5, 2026's Report",
@@ -1381,9 +1383,7 @@
         }
       ],
       "overall_tone": "Sharp risk-off session driven by an AI/tech sell-off. The Nasdaq’s move into correction territory and the breadth of the decline highlighted concentrated vulnerability in growth and AI-related stocks following the midterm results."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-04T20:00:00+00:00",
       "header": "Wednesday, November 4, 2026's Report",
