@@ -1213,7 +1213,9 @@
         }
       ],
       "overall_tone": "Strong risk-on rebound. Lower oil prices and aggressive dip-buying drove a broad rally that more than offset Nvidia-specific weakness, delivering the market’s best session in months."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-06T20:00:00+00:00",
       "header": "Friday, November 6, 2026's Report",
@@ -1297,9 +1299,7 @@
         }
       ],
       "overall_tone": "Stabilization and selective rebound after a volatile week. Tech led a modest recovery, but the broader market remained cautious following the midterm results, the AI sell-off, and resilient labor-market data."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-05T20:00:00+00:00",
       "header": "Thursday, November 5, 2026's Report",
