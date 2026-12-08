@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-07T20:00:00+00:00",
+    "header": "Monday, December 7, 2026's Report",
+    "headline": "U.S. stocks fell on Monday, December 7, 2026, extending the prior session’s losses.",
+    "summary": "U.S. stocks fell on Monday, December 7, 2026, extending the prior session’s losses. Technology and growth shares led the decline, with Nvidia and Tesla among the heaviest weights on the major indexes.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,420.61",
+          "change": "-340.18 points",
+          "pct": "-0.67%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,222.54",
+          "change": "-74.53 points",
+          "pct": "-1.02%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "23,826.04",
+          "change": "-360.74 points",
+          "pct": "-1.49%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,725.26",
+          "change": "-47.65 points",
+          "pct": "-1.72%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was negative.",
+      "sectors": "Technology and consumer discretionary were among the weakest sectors.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields edged lower, with the 10-year yield moving near 5.00%.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices declined. Gold rose modestly on safe-haven demand.",
+      "oil": "",
+      "gold": "Gold rose modestly on safe-haven demand."
+    },
+    "currencies": {
+      "summary": "The VIX rose above 23, reflecting increased expected volatility. Bitcoin was relatively steady after recent declines."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Asian and European markets were mixed to lower in sympathy with U.S. weakness."
+    },
+    "key_drivers": [
+      {
+        "title": "Continued AI/tech pressure",
+        "text": "Nvidia fell after delaying its quarterly (10-Q) filing and citing material weaknesses in internal controls. Broader semiconductor and AI-related names remained under selling pressure."
+      },
+      {
+        "title": "Tesla–SpaceX development",
+        "text": "Tesla shares dropped sharply after the company ended merger talks with SpaceX, removing what would have been a potentially transformative deal."
+      },
+      {
+        "title": "Risk-off tone",
+        "text": "The session reflected ongoing caution following the previous Friday’s weak jobs data, with investors positioning ahead of the Federal Reserve’s December policy meeting later in the week."
+      },
+      {
+        "title": "Sector divergence",
+        "text": "Defensive and communication services areas held up better, while industrials, discretionary, and technology lagged."
+      }
+    ],
+    "overall_tone": "Broadly lower and risk-off. A second consecutive session of notable declines, driven by high-profile technology and growth-stock weakness. Markets entered the new week focused on the upcoming Fed decision and the durability of the AI investment theme."
+  },
+  {
     "timestamp": "2026-12-04T20:00:00+00:00",
     "header": "Friday, December 4, 2026's Report",
     "headline": "U.S. stocks declined sharply on Friday, December 4, 2026, with technology and AI-related shares leading the drop.",
@@ -324,87 +404,5 @@
       }
     ],
     "overall_tone": "Positive and tech-led. A solid start to December as the AI and semiconductor rebound continued, supported by resilient economic readings. Higher yields reflected stronger growth signals, while the broader market maintained a constructive bias heading into the final month of the year."
-  },
-  {
-    "timestamp": "2026-11-30T20:00:00+00:00",
-    "header": "Monday, November 30, 2026's Report",
-    "headline": "U.S. stocks closed higher on Monday, November 30, 2026, the final trading day of the month, as technology and AI-related shares extended their recent rebound.",
-    "summary": "U.S. stocks closed higher on Monday, November 30, 2026, the final trading day of the month, as technology and AI-related shares extended their recent rebound. Gains were led by the Nasdaq, though the advance was not enough to erase November’s overall losses for the major indexes.",
-    "us_equities": {
-      "indices": [
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "50,823.73",
-          "change": "+48.79 points",
-          "pct": "+0.10%",
-          "notes": ""
-        },
-        {
-          "name": "S&P 500",
-          "value": "7,344.73",
-          "change": "+47.24 points",
-          "pct": "+0.65%",
-          "notes": ""
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "24,479.21",
-          "change": "+349.71 points",
-          "pct": "+1.45%",
-          "notes": ""
-        },
-        {
-          "name": "Russell 2000",
-          "value": "",
-          "change": "",
-          "pct": "",
-          "notes": "approximately 2,751.26, up about 0.03%."
-        }
-      ],
-      "volatility": "",
-      "breadth": "",
-      "sectors": "Some defensive sectors lagged.",
-      "notable_movers": [],
-      "other": ""
-    },
-    "bonds": {
-      "summary": "Treasury yields moved higher, with the 10-year yield rising to around 4.94%. Stronger manufacturing data supported the move higher in rates.",
-      "yields": [
-        "10-year: 4.94%"
-      ],
-      "notes": ""
-    },
-    "commodities": {
-      "summary": "Gold declined modestly on the day.",
-      "oil": "",
-      "gold": "Gold declined modestly on the day."
-    },
-    "currencies": {
-      "summary": "The U.S. dollar strengthened, reaching multi-month highs."
-    },
-    "global_markets": {
-      "asia": "",
-      "europe": "",
-      "summary": "Asian markets were generally higher, while European equities were mixed to flat."
-    },
-    "key_drivers": [
-      {
-        "title": "Continued AI/tech rebound",
-        "text": "Investors continued buying beaten-down AI, semiconductor, storage, and related names after the sharp mid-month sell-off. Alphabet and several infrastructure/cybersecurity stocks were standout performers."
-      },
-      {
-        "title": "Month-end positioning",
-        "text": "The session marked the close of a volatile November. Despite the late-month recovery, the S&P 500 finished the month down roughly 3.1% and the Nasdaq down about 3.8% — among the weaker Novembers in recent years."
-      },
-      {
-        "title": "Economic data",
-        "text": "Stronger regional manufacturing readings reinforced expectations that the Federal Reserve remains on a path toward potential further rate increases."
-      },
-      {
-        "title": "Upcoming catalysts",
-        "text": "Attention turned to the jobs report later in the week, Nvidia CEO Jensen Huang’s scheduled appearance before Congress, and the next Federal Reserve decision."
-      }
-    ],
-    "overall_tone": "Modestly positive day with a technology-led rebound that closed out a difficult November on a higher note. Gains were concentrated in growth and AI-related names, while the broader monthly picture remained one of notable losses for the major indexes."
   }
 ]
