@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-08T20:00:00+00:00",
+    "header": "Tuesday, December 8, 2026's Report",
+    "headline": "U.S. stocks rebounded on Tuesday, December 8, 2026, with technology shares leading the recovery after two consecutive sessions of declines.",
+    "summary": "U.S. stocks rebounded on Tuesday, December 8, 2026, with technology shares leading the recovery after two consecutive sessions of declines. Investors bought the dip in select large-cap names while positioning ahead of the Federal Reserve’s policy decision the following day.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,738.80",
+          "change": "+318.19 points",
+          "pct": "+0.63%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,257.08",
+          "change": "+34.54 points",
+          "pct": "+0.48%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,026.11",
+          "change": "+200.07 points",
+          "pct": "+0.84%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,716.49",
+          "change": "",
+          "pct": "-0.32%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was mixed, with small-caps continuing to lag.",
+      "sectors": "Technology and communication services were among the stronger sectors.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "The 10-year Treasury yield held near 5.01%, little changed on the day.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices edged higher. Gold declined modestly.",
+      "oil": "",
+      "gold": "Gold declined modestly."
+    },
+    "currencies": {
+      "summary": "The VIX fell about 6% (to the low 21s), reflecting reduced near-term volatility expectations. The dollar was relatively steady to firmer."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "European markets were mixed to lower. Asian markets showed mixed performance."
+    },
+    "key_drivers": [
+      {
+        "title": "Tech rebound",
+        "text": "After recent selling pressure tied to AI valuation and Nvidia-related concerns, investors rotated back into large-cap technology names. Microsoft provided the largest point contribution to the S&P 500."
+      },
+      {
+        "title": "Fed anticipation",
+        "text": "Markets focused on the Federal Reserve’s December meeting (decision due Wednesday), with expectations centered on the policy path into year-end."
+      },
+      {
+        "title": "Mixed breadth",
+        "text": "Large-cap growth led while the Russell 2000 extended its recent slide, highlighting continued divergence between mega-caps and smaller companies."
+      },
+      {
+        "title": "Sector performance",
+        "text": "Communication services and technology outperformed; materials and some defensive areas lagged."
+      }
+    ],
+    "overall_tone": "Constructive rebound driven by large-cap technology. The session offered a partial recovery from the prior two days’ weakness, though small-caps remained under pressure and attention stayed firmly on the Fed decision and upcoming inflation data."
+  },
+  {
     "timestamp": "2026-12-07T20:00:00+00:00",
     "header": "Monday, December 7, 2026's Report",
     "headline": "U.S. stocks fell on Monday, December 7, 2026, extending the prior session’s losses.",
