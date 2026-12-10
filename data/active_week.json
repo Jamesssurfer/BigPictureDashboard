@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-09T20:00:00+00:00",
+    "header": "Wednesday, December 9, 2026's Report",
+    "headline": "U.S. stocks finished mixed and near flat on Wednesday, December 9, 2026, after a volatile session driven by the Federal Reserve’s rate decision.",
+    "summary": "U.S. stocks finished mixed and near flat on Wednesday, December 9, 2026, after a volatile session driven by the Federal Reserve’s rate decision. The Fed raised its benchmark rate by 25 basis points and signaled the possibility of further increases in 2027, prompting sharp intraday swings before a late recovery.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,735.17",
+          "change": "-3.63 points",
+          "pct": "-0.01%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,258.07",
+          "change": "+0.99 points",
+          "pct": "+0.01%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,063.38",
+          "change": "+37.28 points",
+          "pct": "+0.16%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,734.85",
+          "change": "+18.36 points",
+          "pct": "+0.68%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "Materials and industrials were among the stronger sectors; consumer discretionary and communication services lagged.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields fluctuated but ultimately eased somewhat. The Fed raised the federal funds target range to 4.00%–4.25% and indicated rates could stay higher for longer, with projections pointing to additional hikes in 2027.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Gold moved higher during the session. Oil was relatively steady to modestly higher.",
+      "oil": "",
+      "gold": "Gold moved higher during the session."
+    },
+    "currencies": {
+      "summary": "The VIX rose after the decision but finished lower on the day (around 20.7). The dollar initially strengthened on the hawkish tone before reversing some gains."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed, with focus remaining on the U.S. policy outcome."
+    },
+    "key_drivers": [
+      {
+        "title": "Federal Reserve decision",
+        "text": "The FOMC delivered the expected 25 bp hike. Updated projections and commentary from Chair Kevin Warsh pointed to a higher-for-longer path, including potential additional increases in 2027, which initially pressured equities."
+      },
+      {
+        "title": "Intraday volatility",
+        "text": "Stocks opened higher, sold off sharply after the 2 p.m. ET announcement and press conference, then recovered in the final hour."
+      },
+      {
+        "title": "Sector and style rotation",
+        "text": "Cyclical areas such as materials and industrials led the late rebound, while the Russell 2000 outperformed large-cap indexes."
+      },
+      {
+        "title": "Upcoming data",
+        "text": "Attention now shifts to the next inflation readings for further clues on the policy path."
+      }
+    ],
+    "overall_tone": "Choppy and event-driven. A classic Fed-day session in which the initial hawkish reaction was largely reversed by the close, leaving major indexes essentially unchanged while small-caps advanced."
+  },
+  {
     "timestamp": "2026-12-08T20:00:00+00:00",
     "header": "Tuesday, December 8, 2026's Report",
     "headline": "U.S. stocks rebounded on Tuesday, December 8, 2026, with technology shares leading the recovery after two consecutive sessions of declines.",
