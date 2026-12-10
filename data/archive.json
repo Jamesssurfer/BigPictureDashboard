@@ -1,6 +1,88 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-03T20:00:00+00:00",
+      "header": "Thursday, December 3, 2026's Report",
+      "headline": "U.S. stocks finished mixed on Thursday, December 3, 2026.",
+      "summary": "U.S. stocks finished mixed on Thursday, December 3, 2026. The Nasdaq edged higher while the Dow declined, leaving the S&P 500 nearly flat after a volatile session.",
+      "us_equities": {
+        "indices": [
+          {
+            "name": "Dow Jones Industrial Average",
+            "value": "51,156.87",
+            "change": "-100.45 points",
+            "pct": "-0.20%",
+            "notes": "Ended a seven-session winning streak."
+          },
+          {
+            "name": "S&P 500",
+            "value": "7,405.98",
+            "change": "+4.72 points",
+            "pct": "+0.06%",
+            "notes": ""
+          },
+          {
+            "name": "Nasdaq Composite",
+            "value": "24,773.02",
+            "change": "+84.01 points",
+            "pct": "+0.34%",
+            "notes": ""
+          },
+          {
+            "name": "Russell 2000",
+            "value": "2,778.70",
+            "change": "-2.54 points",
+            "pct": "-0.09%",
+            "notes": ""
+          }
+        ],
+        "volatility": "",
+        "breadth": "Breadth was roughly even to slightly negative.",
+        "sectors": "",
+        "notable_movers": [],
+        "other": ""
+      },
+      "bonds": {
+        "summary": "Treasury yields were mixed to slightly higher, with the 10-year yield around 5.08%.",
+        "yields": [
+          "10-year: 5.08%"
+        ],
+        "notes": ""
+      },
+      "commodities": {
+        "summary": "Oil prices eased. Gold rose in some reports amid safe-haven demand.",
+        "oil": "",
+        "gold": "Gold rose in some reports amid safe-haven demand."
+      },
+      "currencies": {
+        "summary": "Bitcoin fell sharply (to levels last seen around two years earlier) after warnings about cybersecurity threats linked to AI discoveries. The VIX edged higher."
+      },
+      "global_markets": {
+        "asia": "",
+        "europe": "",
+        "summary": "European and Asian markets showed mixed results."
+      },
+      "key_drivers": [
+        {
+          "title": "Mixed tech performance",
+          "text": "Chipmakers and cybersecurity stocks advanced, helping the Nasdaq, while Nvidia was relatively soft amid ongoing focus on CEO Jensen Huang’s recent congressional testimony."
+        },
+        {
+          "title": "Economic data",
+          "text": "Solid ISM Services PMI and low initial jobless claims supported the broader tone."
+        },
+        {
+          "title": "Cybersecurity concerns",
+          "text": "Government and industry warnings about significant threats discovered by AI companies weighed on crypto-related assets and sentiment in parts of the market."
+        },
+        {
+          "title": "Rotation and profit-taking",
+          "text": "The Dow’s pullback reflected some rotation and digestion of recent gains outside pure growth areas."
+        }
+      ],
+      "overall_tone": "Quietly mixed and range-bound. A modest Nasdaq advance offset a small Dow decline, keeping the S&P 500 essentially flat. Attention remained on upcoming employment data, the Federal Reserve’s next decision, and ongoing developments around AI, cybersecurity, and geopolitics."
+    },
+    {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
       "headline": "U.S. stocks finished mixed on Wednesday, December 2, 2026.",
@@ -323,7 +405,9 @@
         }
       ],
       "overall_tone": "Constructive rebound. A solid Black Friday rally, led by technology and semiconductors, closed out a volatile Thanksgiving week on a high note and delivered the strongest weekly performance for major indexes in well over a year. Attention now turns to the full trading week beginning Monday, November 30."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -357,9 +441,7 @@
       },
       "key_drivers": [],
       "overall_tone": "Quiet holiday. No equity market activity occurred on November 26. Attention shifts to the abbreviated Black Friday session and the broader post-holiday trading environment."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
@@ -1287,7 +1369,9 @@
         }
       ],
       "overall_tone": "Constructive risk-on session. Strong results from CoreWeave helped restore confidence in the AI trade, driving technology leadership and allowing major indices to claw back more of the recent losses even as the bond market observed the holiday."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-10T20:00:00+00:00",
       "header": "Tuesday, November 10, 2026's Report",
@@ -1371,9 +1455,7 @@
         }
       ],
       "overall_tone": "Cautious pullback. Sticky inflation data shifted focus back to the Fed path, lifting yields and pressuring equities—particularly rate-sensitive and high-valuation technology shares—after the previous day’s rebound."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-09T20:00:00+00:00",
       "header": "Monday, November 9, 2026's Report",
