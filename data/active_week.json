@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-10T20:00:00+00:00",
+    "header": "Thursday, December 10, 2026's Report",
+    "headline": "U.S. stocks tumbled on Thursday, December 10, 2026, in a broad sell-off.",
+    "summary": "U.S. stocks tumbled on Thursday, December 10, 2026, in a broad sell-off. Major indexes fell roughly 3% as sticky inflation data reinforced concerns about further Federal Reserve rate hikes and pressure continued on AI-related and growth stocks.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,148.59",
+          "change": "-1,586.58 points",
+          "pct": "-3.13%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,046.57",
+          "change": "-211.50 points",
+          "pct": "-2.91%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "23,334.34",
+          "change": "-729.04 points",
+          "pct": "-3.03%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,653.03",
+          "change": "-81.83 points",
+          "pct": "-2.99%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was extremely weak, with the vast majority of stocks declining.",
+      "sectors": "Nearly all S&P 500 sectors finished in the red.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields edged lower despite the risk-off move in equities. Markets continued to price a higher probability of additional rate increases following the prior day’s Fed decision and the latest inflation reading.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Gold declined. Oil prices slipped modestly.",
+      "oil": "",
+      "gold": "Gold declined."
+    },
+    "currencies": {
+      "summary": "The VIX surged more than 26% to close around 26.23, its highest level in recent weeks. Bitcoin also fell sharply. The U.S. dollar strengthened."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were under pressure in sympathy with the U.S. decline."
+    },
+    "key_drivers": [
+      {
+        "title": "Inflation data",
+        "text": "The latest CPI reading showed persistent underlying price pressures, reinforcing the Fed’s higher-for-longer stance after Wednesday’s 25 bp rate hike."
+      },
+      {
+        "title": "AI and growth-stock pressure",
+        "text": "Selling intensified in Nvidia and other AI-linked names amid ongoing concerns about valuations, financing, and the sustainability of the AI investment cycle."
+      },
+      {
+        "title": "Broad risk-off move",
+        "text": "Virtually every major sector declined, with materials and industrials among the hardest hit. The session marked one of the largest single-day drops since mid-to-late November."
+      },
+      {
+        "title": "Fed aftermath",
+        "text": "Investors continued to digest the central bank’s signal of potential additional rate hikes in 2027."
+      }
+    ],
+    "overall_tone": "Sharp risk-off and broad-based decline. The combination of sticky inflation, a hawkish Fed, and renewed AI-related selling drove one of the weakest sessions in recent weeks, pushing the major indexes further below their October peaks."
+  },
+  {
     "timestamp": "2026-12-09T20:00:00+00:00",
     "header": "Wednesday, December 9, 2026's Report",
     "headline": "U.S. stocks finished mixed and near flat on Wednesday, December 9, 2026, after a volatile session driven by the Federal Reserve’s rate decision.",
