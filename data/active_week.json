@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-11T20:00:00+00:00",
+    "header": "Friday, December 11, 2026's Report",
+    "headline": "U.S. stocks finished mixed on Friday, December 11, 2026, with the Nasdaq and S&P 500 recovering some of the prior day’s sharp losses while the Dow slipped.",
+    "summary": "U.S. stocks finished mixed on Friday, December 11, 2026, with the Nasdaq and S&P 500 recovering some of the prior day’s sharp losses while the Dow slipped. Technology and semiconductor shares led the rebound, helped by strength in Broadcom, as oil prices declined.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "48,993.88",
+          "change": "-154.71 points",
+          "pct": "-0.31%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,066.17",
+          "change": "+19.60 points",
+          "pct": "+0.28%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "23,587.96",
+          "change": "+253.62 points",
+          "pct": "+1.09%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,646.16",
+          "change": "",
+          "pct": "-0.26%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields were relatively steady to slightly higher. Markets continued to price a meaningful chance of further Federal Reserve rate increases in early 2027 following this week’s decision and commentary.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices declined notably. Gold was little changed to slightly lower.",
+      "oil": "",
+      "gold": "Gold was little changed to slightly lower."
+    },
+    "currencies": {
+      "summary": "The VIX fell more than 11% (to around 23.25), retreating from Thursday’s spike. The dollar was mixed."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed, with focus remaining on U.S. policy signals and the AI trade."
+    },
+    "key_drivers": [
+      {
+        "title": "Tech rebound",
+        "text": "After Thursday’s broad sell-off, investors bought back semiconductor and select AI-related names. Broadcom’s upbeat forecast provided a key catalyst."
+      },
+      {
+        "title": "Lower oil prices",
+        "text": "Declining crude supported airlines and weighed on energy stocks, contributing to the Dow’s underperformance."
+      },
+      {
+        "title": "Fed commentary",
+        "text": "Additional remarks from policymakers about potential further rate hikes in 2027 capped some of the late-day gains."
+      },
+      {
+        "title": "Weekly performance",
+        "text": "Despite Friday’s partial recovery, the major indexes posted solid weekly losses amid sticky inflation concerns and AI valuation pressure."
+      }
+    ],
+    "overall_tone": "Selective rebound and mixed close. Technology led a partial recovery from the prior session’s steep decline, but the broader market remained cautious after a difficult week dominated by inflation data, the Fed decision, and AI-related volatility."
+  },
+  {
     "timestamp": "2026-12-10T20:00:00+00:00",
     "header": "Thursday, December 10, 2026's Report",
     "headline": "U.S. stocks tumbled on Thursday, December 10, 2026, in a broad sell-off.",
@@ -318,87 +398,5 @@
       }
     ],
     "overall_tone": "Broadly lower and risk-off. A second consecutive session of notable declines, driven by high-profile technology and growth-stock weakness. Markets entered the new week focused on the upcoming Fed decision and the durability of the AI investment theme."
-  },
-  {
-    "timestamp": "2026-12-04T20:00:00+00:00",
-    "header": "Friday, December 4, 2026's Report",
-    "headline": "U.S. stocks declined sharply on Friday, December 4, 2026, with technology and AI-related shares leading the drop.",
-    "summary": "U.S. stocks declined sharply on Friday, December 4, 2026, with technology and AI-related shares leading the drop. Weak employment data and renewed concerns about the AI trade weighed on sentiment, erasing much of the week’s earlier gains.",
-    "us_equities": {
-      "indices": [
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "50,760.79",
-          "change": "-396.08 points",
-          "pct": "-0.77%",
-          "notes": ""
-        },
-        {
-          "name": "S&P 500",
-          "value": "7,297.07",
-          "change": "-108.91 points",
-          "pct": "-1.47%",
-          "notes": ""
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "24,186.78",
-          "change": "-586.24 points",
-          "pct": "-2.37%",
-          "notes": ""
-        },
-        {
-          "name": "Russell 2000",
-          "value": "",
-          "change": "",
-          "pct": "",
-          "notes": "approximately 2,772.91, down about 0.21%."
-        }
-      ],
-      "volatility": "",
-      "breadth": "Breadth was mixed, with more stocks declining than advancing in many cases.",
-      "sectors": "",
-      "notable_movers": [],
-      "other": ""
-    },
-    "bonds": {
-      "summary": "Treasury yields fell, with the 10-year yield declining around 5 basis points to approximately 5.02%, as weaker labor data reduced expectations for aggressive further rate hikes.",
-      "yields": [
-        "10-year: 5"
-      ],
-      "notes": ""
-    },
-    "commodities": {
-      "summary": "Oil prices declined. Gold rose on safe-haven demand.",
-      "oil": "",
-      "gold": "Gold rose on safe-haven demand."
-    },
-    "currencies": {
-      "summary": "The U.S. dollar was little changed to slightly weaker. The VIX rose notably (to the low 20s), reflecting higher expected volatility."
-    },
-    "global_markets": {
-      "asia": "",
-      "europe": "",
-      "summary": "Asian markets were mixed to lower; European equities were relatively steadier."
-    },
-    "key_drivers": [
-      {
-        "title": "Weak jobs report",
-        "text": "November nonfarm payrolls unexpectedly fell by 6,000 (versus expectations of a solid gain of around 86,000–90,000). The unemployment rate edged lower to 4.0%. The soft data raised recession concerns and prompted a shift toward rate-cut pricing for future Fed meetings."
-      },
-      {
-        "title": "AI/tech sell-off",
-        "text": "Reports that OpenAI was falling short of internal revenue targets, combined with ongoing scrutiny of Nvidia and the broader AI investment thesis, triggered heavy selling in semiconductors, software, and related names."
-      },
-      {
-        "title": "Sector rotation",
-        "text": "Defensive areas such as healthcare outperformed, while growth and cyclical technology lagged."
-      },
-      {
-        "title": "Week in review",
-        "text": "Despite Friday’s sharp drop, the major indexes finished the week roughly flat overall."
-      }
-    ],
-    "overall_tone": "Risk-off and growth-sensitive. A combination of disappointing labor data and AI-related disappointment drove a broad decline, with the Nasdaq hit hardest. Markets headed into the weekend focused on the Federal Reserve’s upcoming December meeting and the durability of the AI trade."
   }
 ]
