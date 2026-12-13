@@ -1199,7 +1199,9 @@
         }
       ],
       "overall_tone": "Risk-off and tech-led weakness. The market opened the week under pressure from ongoing Nvidia-related uncertainty and position-trimming ahead of key AI-sector events, resulting in a broad decline that erased a portion of the prior week’s rebound."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-13T20:00:00+00:00",
       "header": "Friday, November 13, 2026's Report",
@@ -1283,9 +1285,7 @@
         }
       ],
       "overall_tone": "Mixed and cautious. The market absorbed residual Nvidia-related volatility and a sticky PPI print without a sharp sell-off, while locking in meaningful weekly gains after a turbulent stretch. Investors remain focused on the path of inflation and Federal Reserve policy heading into December."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-12T20:00:00+00:00",
       "header": "Thursday, November 12, 2026's Report",
