@@ -1283,7 +1283,9 @@
         }
       ],
       "overall_tone": "Mixed and cautious. The market absorbed residual Nvidia-related volatility and a sticky PPI print without a sharp sell-off, while locking in meaningful weekly gains after a turbulent stretch. Investors remain focused on the path of inflation and Federal Reserve policy heading into December."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-12T20:00:00+00:00",
       "header": "Thursday, November 12, 2026's Report",
@@ -1367,9 +1369,7 @@
         }
       ],
       "overall_tone": "Contained pullback. The market demonstrated resilience by recovering from early losses driven by Nvidia’s leadership news and oil volatility, finishing with only modest declines after Wednesday’s stronger session."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-11T20:00:00+00:00",
       "header": "Wednesday, November 11, 2026's Report",
