@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-14T20:00:00+00:00",
+    "header": "Monday, December 14, 2026's Report",
+    "headline": "U.S. stocks declined on Monday, December 14, 2026, with all major indexes falling more than 1%.",
+    "summary": "U.S. stocks declined on Monday, December 14, 2026, with all major indexes falling more than 1%. Technology and AI-related shares remained under pressure following the prior week’s sharp sell-off, while bank stocks also weakened.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "48,499.55",
+          "change": "-494.33 points",
+          "pct": "-1.01%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "6,984.58",
+          "change": "-81.59 points",
+          "pct": "-1.15%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "23,308.75",
+          "change": "-279.21 points",
+          "pct": "-1.18%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,620.58",
+          "change": "",
+          "pct": "-0.97%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was negative.",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields edged slightly lower. Markets continued to price in the possibility of additional Federal Reserve rate increases in 2027 following last week’s decision and commentary.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices were little changed to modestly lower. Gold was mixed to slightly softer.",
+      "oil": "",
+      "gold": "Gold was mixed to slightly softer."
+    },
+    "currencies": {
+      "summary": "The VIX rose about 5.9% to around 24.61. Bitcoin declined."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed to lower amid ongoing U.S. technology and rate concerns."
+    },
+    "key_drivers": [
+      {
+        "title": "Persistent AI and semiconductor pressure",
+        "text": "Chipmakers and AI-linked names remained under selling pressure after last week’s losses, with doubts about valuations, spending sustainability, and related financing continuing to weigh on sentiment."
+      },
+      {
+        "title": "Bank weakness",
+        "text": "Financials extended recent declines, adding to the broader risk-off tone."
+      },
+      {
+        "title": "Early gains reversed",
+        "text": "Markets started higher but sold off as the session progressed, reflecting limited conviction after the prior week’s volatility."
+      },
+      {
+        "title": "Year-to-date context",
+        "text": "The S&P 500 was up only about 2% for 2026 at the close, on track for one of its weaker annual performances in recent years if the trend holds."
+      }
+    ],
+    "overall_tone": "Cautious and lower. The session extended the recent pressure on growth and technology stocks, with limited follow-through from any early optimism and ongoing focus on AI investment returns and the higher-for-longer rate path."
+  },
+  {
     "timestamp": "2026-12-11T20:00:00+00:00",
     "header": "Friday, December 11, 2026's Report",
     "headline": "U.S. stocks finished mixed on Friday, December 11, 2026, with the Nasdaq and S&P 500 recovering some of the prior day’s sharp losses while the Dow slipped.",
@@ -318,85 +398,5 @@
       }
     ],
     "overall_tone": "Constructive rebound driven by large-cap technology. The session offered a partial recovery from the prior two days’ weakness, though small-caps remained under pressure and attention stayed firmly on the Fed decision and upcoming inflation data."
-  },
-  {
-    "timestamp": "2026-12-07T20:00:00+00:00",
-    "header": "Monday, December 7, 2026's Report",
-    "headline": "U.S. stocks fell on Monday, December 7, 2026, extending the prior session’s losses.",
-    "summary": "U.S. stocks fell on Monday, December 7, 2026, extending the prior session’s losses. Technology and growth shares led the decline, with Nvidia and Tesla among the heaviest weights on the major indexes.",
-    "us_equities": {
-      "indices": [
-        {
-          "name": "Dow Jones Industrial Average",
-          "value": "50,420.61",
-          "change": "-340.18 points",
-          "pct": "-0.67%",
-          "notes": ""
-        },
-        {
-          "name": "S&P 500",
-          "value": "7,222.54",
-          "change": "-74.53 points",
-          "pct": "-1.02%",
-          "notes": ""
-        },
-        {
-          "name": "Nasdaq Composite",
-          "value": "23,826.04",
-          "change": "-360.74 points",
-          "pct": "-1.49%",
-          "notes": ""
-        },
-        {
-          "name": "Russell 2000",
-          "value": "2,725.26",
-          "change": "-47.65 points",
-          "pct": "-1.72%",
-          "notes": ""
-        }
-      ],
-      "volatility": "",
-      "breadth": "Breadth was negative.",
-      "sectors": "Technology and consumer discretionary were among the weakest sectors.",
-      "notable_movers": [],
-      "other": ""
-    },
-    "bonds": {
-      "summary": "Treasury yields edged lower, with the 10-year yield moving near 5.00%.",
-      "yields": [],
-      "notes": ""
-    },
-    "commodities": {
-      "summary": "Oil prices declined. Gold rose modestly on safe-haven demand.",
-      "oil": "",
-      "gold": "Gold rose modestly on safe-haven demand."
-    },
-    "currencies": {
-      "summary": "The VIX rose above 23, reflecting increased expected volatility. Bitcoin was relatively steady after recent declines."
-    },
-    "global_markets": {
-      "asia": "",
-      "europe": "",
-      "summary": "Asian and European markets were mixed to lower in sympathy with U.S. weakness."
-    },
-    "key_drivers": [
-      {
-        "title": "Continued AI/tech pressure",
-        "text": "Nvidia fell after delaying its quarterly (10-Q) filing and citing material weaknesses in internal controls. Broader semiconductor and AI-related names remained under selling pressure."
-      },
-      {
-        "title": "Tesla–SpaceX development",
-        "text": "Tesla shares dropped sharply after the company ended merger talks with SpaceX, removing what would have been a potentially transformative deal."
-      },
-      {
-        "title": "Risk-off tone",
-        "text": "The session reflected ongoing caution following the previous Friday’s weak jobs data, with investors positioning ahead of the Federal Reserve’s December policy meeting later in the week."
-      },
-      {
-        "title": "Sector divergence",
-        "text": "Defensive and communication services areas held up better, while industrials, discretionary, and technology lagged."
-      }
-    ],
-    "overall_tone": "Broadly lower and risk-off. A second consecutive session of notable declines, driven by high-profile technology and growth-stock weakness. Markets entered the new week focused on the upcoming Fed decision and the durability of the AI investment theme."
   }
 ]
