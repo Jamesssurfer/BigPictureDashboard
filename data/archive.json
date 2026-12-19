@@ -1259,7 +1259,9 @@
         }
       ],
       "overall_tone": "Deeply risk-off and negative. A broad and aggressive unwind of the AI trade drove major indexes into correction territory, erased most or all of the year’s gains for key benchmarks, and produced the worst weekly performance in more than a year. Volatility rose sharply as the multi-day sell-off intensified into the weekend."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
@@ -1343,9 +1345,7 @@
         }
       ],
       "overall_tone": "Broadly risk-off and negative. Despite a strong Anthropic IPO debut, selling intensified and spread across the market, extending multi-day declines and pushing major indexes to multi-month lows. Breadth was extremely poor, and volatility rose as investors continued to reassess the AI trade and broader growth outlook."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-18T20:00:00+00:00",
       "header": "Wednesday, November 18, 2026's Report",
