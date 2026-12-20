@@ -1175,7 +1175,9 @@
         }
       ],
       "overall_tone": "Strongly positive and risk-on. A dramatic rebound driven by the Nvidia leadership reversal allowed major indexes to snap a multi-day losing streak, exit correction territory, and post some of their largest single-day gains in over a year. Technology and AI stocks led the charge as investors returned following the prior week’s severe sell-off."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-20T20:00:00+00:00",
       "header": "Friday, November 20, 2026's Report",
@@ -1259,9 +1261,7 @@
         }
       ],
       "overall_tone": "Deeply risk-off and negative. A broad and aggressive unwind of the AI trade drove major indexes into correction territory, erased most or all of the year’s gains for key benchmarks, and produced the worst weekly performance in more than a year. Volatility rose sharply as the multi-day sell-off intensified into the weekend."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-19T20:00:00+00:00",
       "header": "Thursday, November 19, 2026's Report",
