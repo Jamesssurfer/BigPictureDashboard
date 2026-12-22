@@ -1,6 +1,86 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-15T20:00:00+00:00",
+      "header": "Tuesday, December 15, 2026's Report",
+      "headline": "U.S. stocks closed lower on Tuesday, December 15, 2026, with major indexes giving back early gains.",
+      "summary": "U.S. stocks closed lower on Tuesday, December 15, 2026, with major indexes giving back early gains. A strong earnings report from Oracle provided a lift to that stock but failed to spark a broader rebound, while energy shares declined on lower oil prices and technology remained mixed.",
+      "us_equities": {
+        "indices": [
+          {
+            "name": "Dow Jones Industrial Average",
+            "value": "47,713.51",
+            "change": "-786.04 points",
+            "pct": "-1.62%",
+            "notes": ""
+          },
+          {
+            "name": "S&P 500",
+            "value": "6,893.46",
+            "change": "-91.12 points",
+            "pct": "-1.30%",
+            "notes": ""
+          },
+          {
+            "name": "Nasdaq Composite",
+            "value": "23,106.43",
+            "change": "-202.32 points",
+            "pct": "-0.87%",
+            "notes": ""
+          },
+          {
+            "name": "Russell 2000",
+            "value": "2,585.55",
+            "change": "",
+            "pct": "-1.34%",
+            "notes": ""
+          }
+        ],
+        "volatility": "",
+        "breadth": "",
+        "sectors": "",
+        "notable_movers": [],
+        "other": ""
+      },
+      "bonds": {
+        "summary": "Treasury yields edged lower after the producer price index showed some cooling in wholesale inflation, though underlying pressures remained a concern for the Federal Reserve’s path.",
+        "yields": [],
+        "notes": ""
+      },
+      "commodities": {
+        "summary": "Oil prices declined notably, reaching multi-month lows and pressuring energy stocks. Gold was relatively steady to slightly higher.",
+        "oil": "",
+        "gold": "Gold was relatively steady to slightly higher."
+      },
+      "currencies": {
+        "summary": "The VIX rose modestly. Markets remained focused on the higher-for-longer rate outlook and AI-related spending sustainability."
+      },
+      "global_markets": {
+        "asia": "",
+        "europe": "",
+        "summary": "Overseas markets were mixed, with attention on U.S. technology earnings and inflation data."
+      },
+      "key_drivers": [
+        {
+          "title": "Oracle earnings",
+          "text": "Strong results and guidance, including progress on AI-related infrastructure, boosted the stock but did not translate into broad market strength."
+        },
+        {
+          "title": "Persistent tech and AI caution",
+          "text": "Nvidia and other AI-linked names continued to face selling pressure, limiting any relief rally."
+        },
+        {
+          "title": "Energy weakness",
+          "text": "Falling oil prices dragged on the energy sector and contributed to the Dow’s underperformance."
+        },
+        {
+          "title": "Year-to-date shift",
+          "text": "The session pushed the Dow and Nasdaq into negative territory for 2026, highlighting the difficult second half of the year amid inflation, rate, and AI valuation concerns."
+        }
+      ],
+      "overall_tone": "Soft and cautious. Early optimism faded into another lower close, with selective strength in Oracle unable to offset broader pressure on technology, energy, and financials as investors remained focused on rates and the durability of AI investments."
+    },
+    {
       "timestamp": "2026-12-14T20:00:00+00:00",
       "header": "Monday, December 14, 2026's Report",
       "headline": "U.S. stocks declined on Monday, December 14, 2026, with all major indexes falling more than 1%.",
@@ -319,7 +399,9 @@
         }
       ],
       "overall_tone": "Choppy and event-driven. A classic Fed-day session in which the initial hawkish reaction was largely reversed by the close, leaving major indexes essentially unchanged while small-caps advanced."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-08T20:00:00+00:00",
       "header": "Tuesday, December 8, 2026's Report",
@@ -399,9 +481,7 @@
         }
       ],
       "overall_tone": "Constructive rebound driven by large-cap technology. The session offered a partial recovery from the prior two days’ weakness, though small-caps remained under pressure and attention stayed firmly on the Fed decision and upcoming inflation data."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-07T20:00:00+00:00",
       "header": "Monday, December 7, 2026's Report",
