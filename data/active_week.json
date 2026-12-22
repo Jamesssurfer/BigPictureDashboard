@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-21T20:00:00+00:00",
+    "header": "Monday, December 21, 2026's Report",
+    "headline": "U.S. stocks advanced for a fourth consecutive session on Monday, December 21, 2026, opening a holiday-shortened trading week on a positive note.",
+    "summary": "U.S. stocks advanced for a fourth consecutive session on Monday, December 21, 2026, opening a holiday-shortened trading week on a positive note. Megacap technology and communication services shares led the gains.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,799.83",
+          "change": "+225.20 points",
+          "pct": "+0.45%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,349.16",
+          "change": "+47.83 points",
+          "pct": "+0.66%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "25,017.28",
+          "change": "+129.10 points",
+          "pct": "+0.52%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,695.66",
+          "change": "",
+          "pct": "+0.32%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "Communication services was among the stronger sectors, supported by gains in Alphabet (up about 2.7%) and Meta.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields edged higher, with the 10-year yield moving near 5.01%.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices were mixed to slightly lower. Gold was relatively steady to modestly higher in some reports.",
+      "oil": "",
+      "gold": "Gold was relatively steady to modestly higher in some reports."
+    },
+    "currencies": {
+      "summary": "The VIX declined further (to around 17.00), continuing its move lower from earlier elevated levels. Bitcoin was softer."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "The constructive U.S. tone supported risk sentiment as markets entered the shortened holiday week."
+    },
+    "key_drivers": [
+      {
+        "title": "Megacap leadership",
+        "text": "Strength in large technology and communication services names, including Alphabet’s gains linked to its latest AI model developments, provided the main lift."
+      },
+      {
+        "title": "Continued rebound",
+        "text": "The session extended the recovery that began the prior week, marking four straight advances after the earlier December sell-off."
+      },
+      {
+        "title": "Selective pressure",
+        "text": "Weakness in certain semiconductors and Anthropic’s decline offset some of the broader gains."
+      },
+      {
+        "title": "Holiday positioning",
+        "text": "Trading volumes were expected to thin as the Christmas holiday approached, with investors positioning for year-end."
+      }
+    ],
+    "overall_tone": "Modestly positive and steady. The fourth consecutive gain reflected ongoing support from megacaps and a constructive risk appetite heading into the final stretch of the year, even as yields remained elevated and some AI-related names faced pressure."
+  },
+  {
     "timestamp": "2026-12-18T20:00:00+00:00",
     "header": "Friday, December 18, 2026's Report",
     "headline": "U.S. stocks rose for a third consecutive session on Friday, December 18, 2026, extending the rebound that began mid-week.",
