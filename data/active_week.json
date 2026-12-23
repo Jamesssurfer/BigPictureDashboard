@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-22T20:00:00+00:00",
+    "header": "Tuesday, December 22, 2026's Report",
+    "headline": "U.S. stocks declined on Tuesday, December 22, 2026, ending a four-day winning streak.",
+    "summary": "U.S. stocks declined on Tuesday, December 22, 2026, ending a four-day winning streak. Semiconductor shares led the pullback after Congress advanced tighter restrictions on advanced chip exports to China.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,781.23",
+          "change": "-18.60 points",
+          "pct": "-0.04%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,318.07",
+          "change": "-31.09 points",
+          "pct": "-0.42%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,745.98",
+          "change": "-271.30 points",
+          "pct": "-1.08%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,676.87",
+          "change": "",
+          "pct": "-0.70%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "Energy was among the stronger sectors.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields edged slightly higher, with the 10-year yield near 5.01–5.02%.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices were relatively steady to modestly higher in some reports. Gold rose modestly.",
+      "oil": "",
+      "gold": "Gold rose modestly."
+    },
+    "currencies": {
+      "summary": "The VIX increased slightly (to around 17.35). Bitcoin advanced."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "The focus remained on U.S. technology policy developments and their implications for the semiconductor sector."
+    },
+    "key_drivers": [
+      {
+        "title": "Chip export restrictions",
+        "text": "Congressional approval of legislation aimed at limiting advanced U.S. chips and related technology access for China weighed heavily on semiconductor stocks."
+      },
+      {
+        "title": "Nvidia pressure",
+        "text": "Shares of Nvidia declined amid the policy news and a credit rating downgrade."
+      },
+      {
+        "title": "Breadth divergence",
+        "text": "Most stocks in the S&P 500 rose, but heavy losses in megacap technology names pulled the major indexes lower."
+      },
+      {
+        "title": "Holiday week",
+        "text": "The session occurred during a holiday-shortened trading week, with volumes and positioning potentially influencing moves."
+      }
+    ],
+    "overall_tone": "Mildly negative and tech-driven. The pullback interrupted the recent rebound, driven primarily by semiconductor weakness tied to new export controls, even as broader market breadth remained relatively constructive outside of technology."
+  },
+  {
     "timestamp": "2026-12-21T20:00:00+00:00",
     "header": "Monday, December 21, 2026's Report",
     "headline": "U.S. stocks advanced for a fourth consecutive session on Monday, December 21, 2026, opening a holiday-shortened trading week on a positive note.",
