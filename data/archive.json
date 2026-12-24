@@ -1,6 +1,86 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-17T20:00:00+00:00",
+      "header": "Thursday, December 17, 2026's Report",
+      "headline": "U.S. stocks surged on Thursday, December 17, 2026, in one of the strongest sessions of the year.",
+      "summary": "U.S. stocks surged on Thursday, December 17, 2026, in one of the strongest sessions of the year. Technology and semiconductor shares led a broad rally, with the Nasdaq posting particularly sharp gains as investors bought back recently pressured AI-related names.",
+      "us_equities": {
+        "indices": [
+          {
+            "name": "Dow Jones Industrial Average",
+            "value": "48,973.79",
+            "change": "+1,057.37 points",
+            "pct": "+2.21%",
+            "notes": ""
+          },
+          {
+            "name": "S&P 500",
+            "value": "7,196.60",
+            "change": "+222.52 points",
+            "pct": "+3.19%",
+            "notes": ""
+          },
+          {
+            "name": "Nasdaq Composite",
+            "value": "24,420.18",
+            "change": "+971.68 points",
+            "pct": "+4.14%",
+            "notes": ""
+          },
+          {
+            "name": "Russell 2000",
+            "value": "2,667.86",
+            "change": "",
+            "pct": "+2.34%",
+            "notes": ""
+          }
+        ],
+        "volatility": "",
+        "breadth": "Breadth was robust, with advancers far outnumbering decliners.",
+        "sectors": "All 11 S&P 500 sectors finished higher, with technology the clear leader.",
+        "notable_movers": [],
+        "other": ""
+      },
+      "bonds": {
+        "summary": "Treasury yields rose, with the 10-year yield climbing toward 4.97%. The equity rally occurred despite higher yields.",
+        "yields": [],
+        "notes": ""
+      },
+      "commodities": {
+        "summary": "Oil prices increased. Gold was mixed to higher in some reports.",
+        "oil": "",
+        "gold": "Gold was mixed to higher in some reports."
+      },
+      "currencies": {
+        "summary": "The VIX plunged more than 14% (to around 20.38), reflecting a sharp drop in expected volatility. Bitcoin advanced."
+      },
+      "global_markets": {
+        "asia": "",
+        "europe": "",
+        "summary": "The strong U.S. tech-led rebound provided a positive tone for global risk assets."
+      },
+      "key_drivers": [
+        {
+          "title": "Semiconductor and AI rebound",
+          "text": "Chip stocks extended the prior day’s gains, with Nvidia leading after related policy and demand developments. The sector’s strength drove the broader indexes higher."
+        },
+        {
+          "title": "Broad participation",
+          "text": "Unlike recent selective sessions, the rally was widespread across sectors and market-cap sizes."
+        },
+        {
+          "title": "Labor data",
+          "text": "Lower-than-expected jobless claims supported risk appetite."
+        },
+        {
+          "title": "Technical recovery",
+          "text": "After a difficult stretch that had pushed the Dow and Nasdaq into negative year-to-date territory earlier in the week, the two-day bounce helped restore positive YTD performance for the major indexes."
+        }
+      ],
+      "overall_tone": "Strong risk-on session. A powerful technology-led surge delivered one of the year’s largest single-day advances, easing recent AI and valuation concerns and lifting market sentiment heading into the final stretch of the year."
+    },
+    {
       "timestamp": "2026-12-16T20:00:00+00:00",
       "header": "Wednesday, December 16, 2026's Report",
       "headline": "U.S. stocks rebounded on Wednesday, December 16, 2026, led by a strong recovery in technology and semiconductor shares.",
@@ -319,7 +399,9 @@
         }
       ],
       "overall_tone": "Selective rebound and mixed close. Technology led a partial recovery from the prior session’s steep decline, but the broader market remained cautious after a difficult week dominated by inflation data, the Fed decision, and AI-related volatility."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-10T20:00:00+00:00",
       "header": "Thursday, December 10, 2026's Report",
@@ -399,9 +481,7 @@
         }
       ],
       "overall_tone": "Sharp risk-off and broad-based decline. The combination of sticky inflation, a hawkish Fed, and renewed AI-related selling drove one of the weakest sessions in recent weeks, pushing the major indexes further below their October peaks."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-09T20:00:00+00:00",
       "header": "Wednesday, December 9, 2026's Report",
@@ -1247,7 +1327,9 @@
         }
       ],
       "overall_tone": "Volatile and mixed. A steep early sell-off in AI and technology stocks was largely reversed by afternoon bargain hunting, resulting in a modestly lower close for the S&P 500 and Nasdaq while the Dow finished higher. Sentiment remained fragile amid inflation data, tariff headlines, and ongoing questions about the AI trade heading into the holiday period."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-24T20:00:00+00:00",
       "header": "Tuesday, November 24, 2026's Report",
@@ -1331,9 +1413,7 @@
         }
       ],
       "overall_tone": "Mixed and rotational. The Dow advanced and reclaimed the 50,000 level on broader participation outside technology, while the S&P 500 and Nasdaq retreated as AI and chip stocks cooled after Monday’s surge. Sentiment remained sensitive to leadership news, valuation concerns, and the upcoming holiday-shortened trading schedule."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-23T20:00:00+00:00",
       "header": "Monday, November 23, 2026's Report",
@@ -4715,7 +4795,9 @@
         }
       ],
       "overall_tone": "Risk-off to start the new week. Equities gave back some of the prior week’s gains as geopolitical uncertainty and higher yields returned to the forefront. Investor focus remained on oil supply risks, the path of interest rates, and any further developments in Middle East diplomacy."
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-25T20:00:00+00:00",
       "header": "Friday, September 25, 2026's Report",
@@ -4795,9 +4877,7 @@
         }
       ],
       "overall_tone": "A constructive close to a turbulent week. Equities showed resilience despite elevated yields and geopolitical uncertainty, supported by cooling oil prices, AI momentum, and solid underlying economic growth. Markets remained attentive to inflation signals, Fed policy, and further developments in the Middle East and U.S.-China relations."
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-24T20:00:00+00:00",
       "header": "Thursday, September 24, 2026's Report",
