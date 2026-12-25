@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-24T20:00:00+00:00",
+    "header": "Thursday, December 24, 2026's Report",
+    "headline": "U.S. stocks rose on Thursday, December 24, 2026, in a shortened Christmas Eve session that closed at 1:00 p.",
+    "summary": "U.S. stocks rose on Thursday, December 24, 2026, in a shortened Christmas Eve session that closed at 1:00 p.m. ET. The advance capped a second straight winning week and marked the traditional start of the “Santa Claus rally” window.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,539.15",
+          "change": "+432.69 points",
+          "pct": "+0.86%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,430.93",
+          "change": "+52.49 points",
+          "pct": "+0.71%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "25,187.15",
+          "change": "+158.19 points",
+          "pct": "+0.63%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "",
+          "change": "",
+          "pct": "",
+          "notes": "approximately 2,701.40, up about 0.5%."
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was strong, with the large majority of stocks advancing.",
+      "sectors": "All 11 S&P 500 sectors finished higher.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields held relatively steady, with the 10-year yield near 5.03%.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices eased. Gold was modestly higher.",
+      "oil": "",
+      "gold": "Gold was modestly higher."
+    },
+    "currencies": {
+      "summary": "The VIX declined further (to the mid-14s), reflecting calm holiday conditions. Bitcoin advanced strongly in related risk-on trading."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were quietly higher in thin year-end trading."
+    },
+    "key_drivers": [
+      {
+        "title": "Trade optimism",
+        "text": "Continuation of positive sentiment from the prior day’s announcement of a six-month U.S.-China trade truce extension supported risk appetite."
+      },
+      {
+        "title": "Megacap leadership",
+        "text": "Large technology and communication services stocks provided steady support in the abbreviated session."
+      },
+      {
+        "title": "Holiday positioning",
+        "text": "Thin volumes on Christmas Eve amplified the upward move as the traditional Santa Claus rally period began (final five trading days of the year plus the first two of January)."
+      },
+      {
+        "title": "Weekly performance",
+        "text": "The S&P 500 gained about 1.8% for the week, the Dow about 1.9%, and the Nasdaq about 1.2%."
+      }
+    ],
+    "overall_tone": "Quietly positive. A broad, low-volume advance on Christmas Eve extended the recent rebound, with the Dow holding above 50,000 and the S&P 500 moving closer to its October record as markets prepared for the Christmas holiday closure."
+  },
+  {
     "timestamp": "2026-12-23T20:00:00+00:00",
     "header": "Wednesday, December 23, 2026's Report",
     "headline": "U.S. stocks rose on Wednesday, December 23, 2026, in the last full trading day of a holiday-shortened week.",
