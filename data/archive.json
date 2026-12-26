@@ -1289,7 +1289,9 @@
         }
       ],
       "overall_tone": "Constructive rebound. A solid Black Friday rally, led by technology and semiconductors, closed out a volatile Thanksgiving week on a high note and delivered the strongest weekly performance for major indexes in well over a year. Attention now turns to the full trading week beginning Monday, November 30."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -1323,9 +1325,7 @@
       },
       "key_drivers": [],
       "overall_tone": "Quiet holiday. No equity market activity occurred on November 26. Attention shifts to the abbreviated Black Friday session and the broader post-holiday trading environment."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-25T20:00:00+00:00",
       "header": "Wednesday, November 25, 2026's Report",
