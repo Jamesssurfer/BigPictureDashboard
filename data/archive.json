@@ -1209,7 +1209,9 @@
         }
       ],
       "overall_tone": "Modestly positive day with a technology-led rebound that closed out a difficult November on a higher note. Gains were concentrated in growth and AI-related names, while the broader monthly picture remained one of notable losses for the major indexes."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-11-27T20:00:00+00:00",
       "header": "Friday, November 27, 2026's Report",
@@ -1289,9 +1291,7 @@
         }
       ],
       "overall_tone": "Constructive rebound. A solid Black Friday rally, led by technology and semiconductors, closed out a volatile Thanksgiving week on a high note and delivered the strongest weekly performance for major indexes in well over a year. Attention now turns to the full trading week beginning Monday, November 30."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-26T20:00:00+00:00",
       "header": "Thursday, November 26, 2026's Report",
@@ -4793,7 +4793,9 @@
         }
       ],
       "overall_tone": "Cautious and range-bound. Equities edged lower for a second consecutive session under the weight of higher long-term yields, even as softer oil prices and some AI optimism limited the downside. Attention remained on inflation data, labor market indicators, and any further developments in energy markets or Middle East diplomacy."
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-09-28T20:00:00+00:00",
       "header": "Monday, September 28, 2026's Report",
@@ -4875,9 +4877,7 @@
         }
       ],
       "overall_tone": "Risk-off to start the new week. Equities gave back some of the prior week’s gains as geopolitical uncertainty and higher yields returned to the forefront. Investor focus remained on oil supply risks, the path of interest rates, and any further developments in Middle East diplomacy."
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-09-25T20:00:00+00:00",
       "header": "Friday, September 25, 2026's Report",
