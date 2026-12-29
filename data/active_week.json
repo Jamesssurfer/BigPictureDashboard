@@ -1,5 +1,87 @@
 [
   {
+    "timestamp": "2026-12-28T20:00:00+00:00",
+    "header": "Monday, December 28, 2026's Report",
+    "headline": "U.S. stocks finished modestly lower on Monday, December 28, 2026, in the first full trading session after the Christmas holiday.",
+    "summary": "U.S. stocks finished modestly lower on Monday, December 28, 2026, in the first full trading session after the Christmas holiday. Declines in large technology names outweighed a partial recovery in some semiconductor stocks.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,481.92",
+          "change": "-57.23 points",
+          "pct": "-0.11%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,418.97",
+          "change": "-11.96 points",
+          "pct": "-0.16%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "25,090.63",
+          "change": "",
+          "pct": "",
+          "notes": "down about 0.38%."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,692.19",
+          "change": "",
+          "pct": "",
+          "notes": "down about 0.34%."
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was mixed to negative.",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "The 10-year Treasury yield edged higher to around 5.04%.",
+      "yields": [
+        "10-year: 5.04%"
+      ],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices rose modestly. Gold was higher.",
+      "oil": "",
+      "gold": "Gold was higher."
+    },
+    "currencies": {
+      "summary": "The VIX rose to about 15.43. The U.S. dollar strengthened. Bitcoin declined."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed in thin post-holiday trading."
+    },
+    "key_drivers": [
+      {
+        "title": "Large-cap technology weakness",
+        "text": "Declines in several Magnificent Seven-style names weighed on the major indexes."
+      },
+      {
+        "title": "Geopolitical and policy concerns",
+        "text": "Reports involving U.S. actions related to Cuba and ongoing attention to chip export controls contributed to cautious sentiment."
+      },
+      {
+        "title": "Post-holiday session",
+        "text": "Volume was relatively light as the final trading week of 2026 began. The S&P 500 remains below its October record high."
+      },
+      {
+        "title": "Sector rotation",
+        "text": "Consumer staples and energy outperformed, while communication services and consumer discretionary lagged."
+      }
+    ],
+    "overall_tone": "Mildly negative. A quiet, low-volume decline after the holiday break, with large technology stocks acting as the main drag while the broader market stayed relatively contained. The session marked the start of the final trading days of the year."
+  },
+  {
     "timestamp": "2026-12-24T20:00:00+00:00",
     "header": "Thursday, December 24, 2026's Report",
     "headline": "U.S. stocks rose on Thursday, December 24, 2026, in a shortened Christmas Eve session that closed at 1:00 p.",
