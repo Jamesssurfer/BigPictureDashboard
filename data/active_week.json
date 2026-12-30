@@ -1,5 +1,87 @@
 [
   {
+    "timestamp": "2026-12-29T20:00:00+00:00",
+    "header": "Tuesday, December 29, 2026's Report",
+    "headline": "U.S. stocks closed lower on Tuesday, December 29, 2026, for a second consecutive session.",
+    "summary": "U.S. stocks closed lower on Tuesday, December 29, 2026, for a second consecutive session. Weakness in technology and semiconductor stocks, along with rising Treasury yields, weighed on the major indexes in thin year-end trading.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "50,455.94",
+          "change": "-25.98 points",
+          "pct": "-0.05%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,393.40",
+          "change": "-25.57 points",
+          "pct": "-0.34%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,936.33",
+          "change": "-154.30 points",
+          "pct": "-0.61%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,686.33",
+          "change": "",
+          "pct": "",
+          "notes": "down about 0.22%."
+        }
+      ],
+      "volatility": "",
+      "breadth": "Breadth was negative, with more decliners than advancers.",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields rose. The 10-year yield climbed to around 5.06–5.10%, reaching its highest level in several weeks.",
+      "yields": [
+        "10-year: 5.06–5.10%"
+      ],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices declined. Gold was lower.",
+      "oil": "",
+      "gold": "Gold was lower."
+    },
+    "currencies": {
+      "summary": "The VIX edged higher to about 15.55. The U.S. dollar strengthened. Bitcoin was softer."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed amid light year-end volumes."
+    },
+    "key_drivers": [
+      {
+        "title": "AI and semiconductor pressure",
+        "text": "Concerns over the AI trade, chip export restrictions, and specific company developments (including reports related to Alphabet’s Gemini models) weighed on technology stocks."
+      },
+      {
+        "title": "Rising yields",
+        "text": "Higher Treasury yields reflected ongoing expectations for tighter Federal Reserve policy and contributed to caution."
+      },
+      {
+        "title": "Geopolitical backdrop",
+        "text": "Developments related to U.S. actions in Cuba and broader trade/tech tensions added to the cautious tone."
+      },
+      {
+        "title": "Year-end conditions",
+        "text": "Trading remained thin as the final sessions of 2026 continued. The S&P 500 remains roughly 5% below its October record high."
+      }
+    ],
+    "overall_tone": "Modestly negative. A second straight decline driven by technology weakness and higher yields, with the Dow holding up relatively better than the Nasdaq in light holiday-week volume."
+  },
+  {
     "timestamp": "2026-12-28T20:00:00+00:00",
     "header": "Monday, December 28, 2026's Report",
     "headline": "U.S. stocks finished modestly lower on Monday, December 28, 2026, in the first full trading session after the Christmas holiday.",
