@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-30T20:00:00+00:00",
+    "header": "Wednesday, December 30, 2026's Report",
+    "headline": "U.S. stocks fell for a third consecutive session on Wednesday, December 30, 2026.",
+    "summary": "U.S. stocks fell for a third consecutive session on Wednesday, December 30, 2026. The Dow Jones Industrial Average closed back below the 50,000 level as Federal Reserve minutes reinforced expectations for further rate hikes and technology stocks remained under pressure.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,962.51",
+          "change": "-493.43 points",
+          "pct": "-0.98%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,331.44",
+          "change": "-61.96 points",
+          "pct": "-0.84%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,729.82",
+          "change": "",
+          "pct": "",
+          "notes": "down about 0.83%."
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,645.17",
+          "change": "",
+          "pct": "",
+          "notes": "down about 1.53%."
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "Selling was broad, with the large majority of S&P 500 stocks declining and all or nearly all sectors finishing lower.",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields were mixed to slightly lower after the Fed minutes, with the 10-year yield near 5.06%.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "Oil prices declined. Gold was softer.",
+      "oil": "",
+      "gold": "Gold was softer."
+    },
+    "currencies": {
+      "summary": "The VIX rose to about 16.82. The U.S. dollar was firmer."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were mixed in light year-end conditions."
+    },
+    "key_drivers": [
+      {
+        "title": "Federal Reserve minutes",
+        "text": "The December FOMC minutes indicated that nearly all participants judged further rate increases would likely be appropriate, reinforcing market expectations for additional tightening in 2027."
+      },
+      {
+        "title": "Technology and AI weakness",
+        "text": "Semiconductor and large-cap technology stocks continued to lag amid ongoing questions about the durability of the AI trade and the impact of higher interest rates."
+      },
+      {
+        "title": "Broad risk-off tone",
+        "text": "Declines were not limited to technology; most sectors and the majority of individual stocks finished lower."
+      },
+      {
+        "title": "Year-end trading",
+        "text": "Volume remained light ahead of the final session of the year (Thursday) and the New Year’s Day holiday closure."
+      }
+    ],
+    "overall_tone": "Negative. A third straight decline that pushed the Dow back below 50,000, driven by Fed policy concerns and continued technology weakness in thin year-end trading. The S&P 500 still holds a solid gain for the full year heading into the final session of 2026."
+  },
+  {
     "timestamp": "2026-12-29T20:00:00+00:00",
     "header": "Tuesday, December 29, 2026's Report",
     "headline": "U.S. stocks closed lower on Tuesday, December 29, 2026, for a second consecutive session.",
