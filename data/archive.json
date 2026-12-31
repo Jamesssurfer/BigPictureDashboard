@@ -1,6 +1,86 @@
 {
   "past_2_weeks": [
     {
+      "timestamp": "2026-12-24T20:00:00+00:00",
+      "header": "Thursday, December 24, 2026's Report",
+      "headline": "U.S. stocks rose on Thursday, December 24, 2026, in a shortened Christmas Eve session that closed at 1:00 p.",
+      "summary": "U.S. stocks rose on Thursday, December 24, 2026, in a shortened Christmas Eve session that closed at 1:00 p.m. ET. The advance capped a second straight winning week and marked the traditional start of the “Santa Claus rally” window.",
+      "us_equities": {
+        "indices": [
+          {
+            "name": "Dow Jones Industrial Average",
+            "value": "50,539.15",
+            "change": "+432.69 points",
+            "pct": "+0.86%",
+            "notes": ""
+          },
+          {
+            "name": "S&P 500",
+            "value": "7,430.93",
+            "change": "+52.49 points",
+            "pct": "+0.71%",
+            "notes": ""
+          },
+          {
+            "name": "Nasdaq Composite",
+            "value": "25,187.15",
+            "change": "+158.19 points",
+            "pct": "+0.63%",
+            "notes": ""
+          },
+          {
+            "name": "Russell 2000",
+            "value": "",
+            "change": "",
+            "pct": "",
+            "notes": "approximately 2,701.40, up about 0.5%."
+          }
+        ],
+        "volatility": "",
+        "breadth": "Breadth was strong, with the large majority of stocks advancing.",
+        "sectors": "All 11 S&P 500 sectors finished higher.",
+        "notable_movers": [],
+        "other": ""
+      },
+      "bonds": {
+        "summary": "Treasury yields held relatively steady, with the 10-year yield near 5.03%.",
+        "yields": [],
+        "notes": ""
+      },
+      "commodities": {
+        "summary": "Oil prices eased. Gold was modestly higher.",
+        "oil": "",
+        "gold": "Gold was modestly higher."
+      },
+      "currencies": {
+        "summary": "The VIX declined further (to the mid-14s), reflecting calm holiday conditions. Bitcoin advanced strongly in related risk-on trading."
+      },
+      "global_markets": {
+        "asia": "",
+        "europe": "",
+        "summary": "Overseas markets were quietly higher in thin year-end trading."
+      },
+      "key_drivers": [
+        {
+          "title": "Trade optimism",
+          "text": "Continuation of positive sentiment from the prior day’s announcement of a six-month U.S.-China trade truce extension supported risk appetite."
+        },
+        {
+          "title": "Megacap leadership",
+          "text": "Large technology and communication services stocks provided steady support in the abbreviated session."
+        },
+        {
+          "title": "Holiday positioning",
+          "text": "Thin volumes on Christmas Eve amplified the upward move as the traditional Santa Claus rally period began (final five trading days of the year plus the first two of January)."
+        },
+        {
+          "title": "Weekly performance",
+          "text": "The S&P 500 gained about 1.8% for the week, the Dow about 1.9%, and the Nasdaq about 1.2%."
+        }
+      ],
+      "overall_tone": "Quietly positive. A broad, low-volume advance on Christmas Eve extended the recent rebound, with the Dow holding above 50,000 and the S&P 500 moving closer to its October record as markets prepared for the Christmas holiday closure."
+    },
+    {
       "timestamp": "2026-12-23T20:00:00+00:00",
       "header": "Wednesday, December 23, 2026's Report",
       "headline": "U.S. stocks rose on Wednesday, December 23, 2026, in the last full trading day of a holiday-shortened week.",
@@ -319,7 +399,9 @@
         }
       ],
       "overall_tone": "Positive and broad. The third straight advance capped a strong recovery week, with improved breadth and falling volatility signaling a more constructive short-term backdrop, even as questions around AI demand and rates remain in focus."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-17T20:00:00+00:00",
       "header": "Thursday, December 17, 2026's Report",
@@ -399,9 +481,7 @@
         }
       ],
       "overall_tone": "Strong risk-on session. A powerful technology-led surge delivered one of the year’s largest single-day advances, easing recent AI and valuation concerns and lifting market sentiment heading into the final stretch of the year."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-16T20:00:00+00:00",
       "header": "Wednesday, December 16, 2026's Report",
@@ -1287,7 +1367,9 @@
         }
       ],
       "overall_tone": "Mixed and rotational. The Dow’s continued climb highlighted support outside of technology, while the Nasdaq’s pullback reflected ongoing caution toward AI and semiconductor leadership. Markets remained focused on upcoming employment data and the Federal Reserve’s next policy meeting."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
@@ -1367,9 +1449,7 @@
         }
       ],
       "overall_tone": "Positive and tech-led. A solid start to December as the AI and semiconductor rebound continued, supported by resilient economic readings. Higher yields reflected stronger growth signals, while the broader market maintained a constructive bias heading into the final month of the year."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-11-30T20:00:00+00:00",
       "header": "Monday, November 30, 2026's Report",
@@ -4695,7 +4775,9 @@
         }
       ],
       "overall_tone": "Constructive and tech-led to start the week. The Nasdaq’s record close and the S&P 500’s approach to its all-time high reflected resilience in growth and AI-related names, even as elevated bond yields and residual geopolitical/oil uncertainty remained in the background. Markets looked ahead to earnings and Fed communications for the next catalysts."
-    },
+    }
+  ],
+  "past_6_months": [
     {
       "timestamp": "2026-10-02T20:00:00+00:00",
       "header": "Friday, October 2, 2026's Report",
@@ -4779,9 +4861,7 @@
         }
       ],
       "overall_tone": "Risk-on to close the week. Soft jobs data provided a clear catalyst for lower rate-hike expectations and a broad equity rally, allowing the Nasdaq to hit a fresh record and the S&P 500 to approach its all-time high. Markets remained focused on the interplay between labor-market cooling, still-elevated long-term yields, and oil-price volatility as key influences on the Fed’s path."
-    }
-  ],
-  "past_6_months": [
+    },
     {
       "timestamp": "2026-10-01T20:00:00+00:00",
       "header": "Thursday, October 1, 2026's Report",
