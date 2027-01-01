@@ -1,5 +1,85 @@
 [
   {
+    "timestamp": "2026-12-31T20:00:00+00:00",
+    "header": "Thursday, December 31, 2026's Report",
+    "headline": "U.S. stocks ended 2026 with a fourth straight daily loss on Thursday, December 31.",
+    "summary": "U.S. stocks ended 2026 with a fourth straight daily loss on Thursday, December 31. A jump in oil prices on reports that President Trump was considering renewed strikes on Iran pushed Treasury yields higher and weighed on equities.",
+    "us_equities": {
+      "indices": [
+        {
+          "name": "Dow Jones Industrial Average",
+          "value": "49,520.78",
+          "change": "-441.73 points",
+          "pct": "-0.88%",
+          "notes": ""
+        },
+        {
+          "name": "S&P 500",
+          "value": "7,265.61",
+          "change": "-65.83 points",
+          "pct": "-0.90%",
+          "notes": ""
+        },
+        {
+          "name": "Nasdaq Composite",
+          "value": "24,493.17",
+          "change": "-236.65 points",
+          "pct": "-0.96%",
+          "notes": ""
+        },
+        {
+          "name": "Russell 2000",
+          "value": "2,621.44",
+          "change": "-23.73 points",
+          "pct": "-0.90%",
+          "notes": ""
+        }
+      ],
+      "volatility": "",
+      "breadth": "",
+      "sectors": "",
+      "notable_movers": [],
+      "other": ""
+    },
+    "bonds": {
+      "summary": "Treasury yields climbed sharply in a shortened session. The 2-year and 10-year yields each rose about 15 basis points, to roughly 4.98% and 5.20%, and the 30-year reached about 5.58%. The 10-year yield finished the year about a full percentage point higher than it began. Markets still priced in roughly an 85% chance of a January rate hike.",
+      "yields": [],
+      "notes": ""
+    },
+    "commodities": {
+      "summary": "WTI crude settled 5.9% higher at $80.87 a barrel, up about 41% for the year. March Brent settled 7.1% higher at $90.33. U.S. copper futures gained about 10%. Gold rebounded around 1.5% to near $3,580 an ounce but still lost about 17% in 2026, while silver rose nearly 5% to about $42.50.",
+      "oil": "WTI crude settled 5.9% higher at $80.87 a barrel, up about 41% for the year. March Brent settled 7.1% higher at $90.33. U.S.",
+      "gold": "Gold rebounded around 1.5% to near $3,580 an ounce but still lost about 17% in 2026, while silver rose nearly 5% to about $42.50."
+    },
+    "currencies": {
+      "summary": "The VIX rose 5.2% to 17.69. The U.S. dollar index gained about 0.4% to near 107.5, its highest in 22 months, and the dollar traded near 163 yen. Bitcoin gave back an early rally above $51,000 and was near $49,400 after the U.S. close, leaving it down more than 40% for the year."
+    },
+    "global_markets": {
+      "asia": "",
+      "europe": "",
+      "summary": "Overseas markets were quiet and mixed. Europe's STOXX 600 was nearly flat at 662.73 and finished 2026 up 11.9%, well ahead of the S&P 500. Hong Kong's Hang Seng edged up 0.2% in a shortened session. Markets in Japan, South Korea and Germany were closed."
+    },
+    "key_drivers": [
+      {
+        "title": "Iran tensions",
+        "text": "A New York Times report that the White House was weighing further strikes on Iran lifted oil and revived inflation concerns. No final decision had been made."
+      },
+      {
+        "title": "Copper tariffs and Fed policy",
+        "text": "The new tariff, effective January 1, added to inflation worries a day after Fed minutes signaled more rate increases. The Fed raised rates twice in 2026."
+      },
+      {
+        "title": "AI and chip weakness",
+        "text": "Doubts about debt-funded AI spending persisted. Nvidia ended the year down 27.7% after a 41% drop in the fourth quarter, and tighter chip export legislation was set to take effect."
+      },
+      {
+        "title": "Year-end scorecard",
+        "text": "For 2026, the S&P 500 gained 6.1%, the Russell 2000 5.6%, the Nasdaq 5.4% and the Dow 3.0%. The S&P 500 lost 1.1% in December, its fourth straight monthly decline and its longest such streak since 2011."
+      }
+    ],
+    "overall_tone": "Negative. Stocks and bonds sold off together as geopolitical and trade risks fed inflation fears, and the S&P 500 lost about 2.2% for the week. U.S. markets are closed on January 1 and reopen on Monday, January 4."
+  },
+  {
     "timestamp": "2026-12-30T20:00:00+00:00",
     "header": "Wednesday, December 30, 2026's Report",
     "headline": "U.S. stocks fell for a third consecutive session on Wednesday, December 30, 2026.",
