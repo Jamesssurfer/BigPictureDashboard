@@ -319,7 +319,9 @@
         }
       ],
       "overall_tone": "Modestly positive and steady. The fourth consecutive gain reflected ongoing support from megacaps and a constructive risk appetite heading into the final stretch of the year, even as yields remained elevated and some AI-related names faced pressure."
-    },
+    }
+  ],
+  "past_1_month": [
     {
       "timestamp": "2026-12-18T20:00:00+00:00",
       "header": "Friday, December 18, 2026's Report",
@@ -399,9 +401,7 @@
         }
       ],
       "overall_tone": "Positive and broad. The third straight advance capped a strong recovery week, with improved breadth and falling volatility signaling a more constructive short-term backdrop, even as questions around AI demand and rates remain in focus."
-    }
-  ],
-  "past_1_month": [
+    },
     {
       "timestamp": "2026-12-17T20:00:00+00:00",
       "header": "Thursday, December 17, 2026's Report",
@@ -1285,7 +1285,9 @@
         }
       ],
       "overall_tone": "Quietly mixed and range-bound. A modest Nasdaq advance offset a small Dow decline, keeping the S&P 500 essentially flat. Attention remained on upcoming employment data, the Federal Reserve’s next decision, and ongoing developments around AI, cybersecurity, and geopolitics."
-    },
+    }
+  ],
+  "past_3_months": [
     {
       "timestamp": "2026-12-02T20:00:00+00:00",
       "header": "Wednesday, December 2, 2026's Report",
@@ -1367,9 +1369,7 @@
         }
       ],
       "overall_tone": "Mixed and rotational. The Dow’s continued climb highlighted support outside of technology, while the Nasdaq’s pullback reflected ongoing caution toward AI and semiconductor leadership. Markets remained focused on upcoming employment data and the Federal Reserve’s next policy meeting."
-    }
-  ],
-  "past_3_months": [
+    },
     {
       "timestamp": "2026-12-01T20:00:00+00:00",
       "header": "Tuesday, December 1, 2026's Report",
